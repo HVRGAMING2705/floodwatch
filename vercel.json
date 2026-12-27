@@ -28,7 +28,7 @@
     },
     {
      "key": "Access-Control-Allow-Origin",
-     "value": "https://floodwatch.vercel.app"
+     "value": "https://floodwatch-jade.vercel.app"
     },
     {
      "key": "Content-Security-Policy",
